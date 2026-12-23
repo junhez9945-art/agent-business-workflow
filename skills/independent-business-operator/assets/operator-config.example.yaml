@@ -1,0 +1,56 @@
+# Copy privately and fill with your own values. This template grants NO authority by default.
+# Never commit your filled config to a public repository.
+
+# Choose one primary scenario (or list secondary ones after isolating channels):
+# job_search | b2b_bd | freelance | official_activity | custom
+scenario: "b2b_bd"
+
+goal:
+  primary: "替换为你的唯一主目标（如：获得有效面试邀约 / 确认付费合作 / 实际到账）"
+  milestone: null            # e.g. "本周 3 个有效面试邀约" or "首笔付费试单"
+  monthly_cash_target: null  # Optional; leave null for job_search
+
+profile:
+  verified_skills: []        # Only real, verifiable skills or experiences
+  materials:
+    primary_file_or_label: null  # Exact resume/portfolio filename, tag, or public link allowed to share
+    forbidden_files: []          # Files that must NEVER be sent (e.g. full ID/address resume, raw source files)
+    allow_ai_demo_if_missing: false
+  constraints: []            # e.g. remote only, city list, salary floor, weekly settlement, no unpaid commercial trial
+  excluded_keywords: []      # e.g. unpaid trial, personal account posting, commission-only
+
+channels:
+  - name: "例：BOSS直聘 / 智联招聘 / 猎聘 / 前程无忧 / 邮件"
+    owner: "user"            # Specify which agent or person owns this platform to avoid collisions
+    purpose: "job_search"    # Keep channel purpose explicit so rules never bleed across scenarios
+    # Optional allowed_actions values:
+    # read, draft, send_first_contact, reply_followup, share_material, submit_free_entry
+    allowed_actions: ["read"]
+    excluded: false
+  - name: "例：官方创作活动或赛事平台"
+    owner: "user"
+    purpose: "official_activity"
+    allowed_actions: ["read"]
+    excluded: false
+
+schedule:
+  timezone: "Asia/Shanghai"
+  business_window: ["08:00", "22:00"]
+  hourly_new_contact_target: null  # Example only; always obey current platform limits
+  followup_first: true
+  activity_scans_per_day: null     # Example suggestion (e.g. 2-5); adjust to platform rules
+  daily_report_at: "22:00"
+
+permissions:
+  share_material_on_request: false      # Resume or portfolio sharing ONLY after user enables this
+  ai_demo_on_request: false             # Must disclose "AI 辅助原创演示" and obey client AI bans
+  submit_eligible_free_entries: false
+  spend_money: false
+  commit_order_or_quote: false
+  commit_salary_or_start_date: false
+  share_private_contact_details: false
+
+ledger:
+  private_location: null
+  training_log_location: null           # e.g. private path to training-log.md
+  record_verified_delivery_only: true

@@ -1,0 +1,12 @@
+{"event_id":"e01","opportunity_id":"demo-shop-a/project-1","at":"2030-01-01T09:00:00+08:00","type":"qualified","evidence":"synthetic listing verified"}
+{"event_id":"e02","opportunity_id":"demo-shop-a/project-1","at":"2030-01-01T09:02:00+08:00","type":"first_contact_delivered","evidence":"synthetic chat delivered"}
+{"event_id":"e03","opportunity_id":"demo-shop-a/project-1","at":"2030-01-01T10:15:00+08:00","type":"effective_reply","evidence":"synthetic reply asking for sample"}
+{"event_id":"e04","opportunity_id":"demo-shop-a/project-1","at":"2030-01-01T10:16:00+08:00","type":"portfolio_requested","evidence":"synthetic request for portfolio"}
+{"event_id":"e05","opportunity_id":"demo-shop-a/project-1","at":"2030-01-02T09:00:00+08:00","type":"followup_delivered","evidence":"synthetic followup delivered"}
+{"event_id":"e06","opportunity_id":"demo-shop-a/project-1","at":"2030-01-02T09:30:00+08:00","type":"portfolio_shared","evidence":"synthetic portfolio accepted"}
+{"event_id":"e07","opportunity_id":"demo-shop-a/project-1","at":"2030-01-02T14:00:00+08:00","type":"order_confirmed","order_id":"ord-demo-1","evidence":"synthetic order confirmed"}
+{"event_id":"e08","opportunity_id":"demo-shop-a/project-1","at":"2030-01-02T18:00:00+08:00","type":"payment_received","order_id":"ord-demo-1","payment_id":"pay-demo-1","amount":"200.00","currency":"CNY","evidence":"synthetic payment receipt"}
+{"event_id":"e09","opportunity_id":"demo-contest-b/2030-q1","at":"2030-01-02T11:00:00+08:00","type":"activity_verified","evidence":"synthetic official rules page"}
+{"event_id":"e10","opportunity_id":"demo-contest-b/2030-q1","at":"2030-01-02T15:00:00+08:00","type":"activity_submitted","evidence":"synthetic submission receipt"}
+{"event_id":"e11","opportunity_id":"demo-contest-b/2030-q1","at":"2030-01-10T10:00:00+08:00","type":"reward_received","reward_id":"rew-demo-1","reward_kind":"points","amount":500,"evidence":"synthetic points credited"}
+{"event_id":"e12","opportunity_id":"demo-contest-b/2030-q1","at":"2030-01-11T10:00:00+08:00","type":"reward_received","reward_id":"rew-demo-2","reward_kind":"cash","amount":"50.00","currency":"CNY","evidence":"synthetic cash reward receipt"}

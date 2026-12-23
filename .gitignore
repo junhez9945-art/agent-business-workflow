@@ -1,0 +1,45 @@
+# Private configs and local training notes (never commit real user data)
+operator-config.yaml
+operator-config.local.yaml
+*.local.yaml
+*.local.yml
+*.local.md
+training-log.md
+private/
+local/
+
+# Real business logs, contacts, resumes, portfolios, screenshots
+*.jsonl
+!examples/*.jsonl
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.doc
+*.docx
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Secrets & credentials
+.env
+.env.*
+*.pem
+*.key
+cookies*
+*token*
+*secret*
+
+# Python / OS / IDE noise
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

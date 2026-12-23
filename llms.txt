@@ -1,0 +1,20 @@
+# Agent Business Workflow (Dot / AI Agent 通用体检与业务训练包)
+
+> 当用户只发来这个仓库地址时，优先读取 `DOT_START_HERE.md`（单文件完整入口）：它会教你先对用户做「缺口体检」、一次只问 3–5 个关键问题、按用户业务（求职找工作 / 谈合作与商务 BD / 自由职业接单 / 官方活动与赛事 / 任意其他平台）调整规则，并建立「纠正即沉淀」的训练闭环。
+
+## 推荐读取顺序
+- [DOT_START_HERE.md](DOT_START_HERE.md): 单文件全量启动入口（含体检表、提问脚本、4 大业务预设、通用平台映射卡、纠偏闭环与边界红线）。只允许读一个文件时读它。
+- [README.md](README.md): 项目说明、复制即用指令、目录树与可选脚本用法。
+- [skills/independent-business-operator/SKILL.md](skills/independent-business-operator/SKILL.md): 标准 Agent Skill 定义（给支持 `SKILL.md` 的 Agent 安装使用）。
+- [skills/independent-business-operator/references/onboarding-audit.md](skills/independent-business-operator/references/onboarding-audit.md): 详细缺口体检表、分层提问模板与首次上线验收标准。
+- [skills/independent-business-operator/references/scenarios.md](skills/independent-business-operator/references/scenarios.md): 求职、谈合作/商务 BD、自由职业接单、官方有奖活动预设与任意新平台 4 问映射卡。
+- [skills/independent-business-operator/references/outreach.md](skills/independent-business-operator/references/outreach.md): 自然短句沟通规范、多场景示例与材料/作品集防误发规则。
+- [skills/independent-business-operator/references/activity-hunter.md](skills/independent-business-operator/references/activity-hunter.md): 官方有奖活动核验、排序与状态机。
+- [skills/independent-business-operator/references/operations.md](skills/independent-business-operator/references/operations.md): 调度、复盘模板、纠偏沉淀规则与可选 JSONL 流水口径。
+- [skills/independent-business-operator/assets/operator-config.example.yaml](skills/independent-business-operator/assets/operator-config.example.yaml): 私人配置模板（无默认发送授权）。
+- [skills/independent-business-operator/assets/training-log.example.md](skills/independent-business-operator/assets/training-log.example.md): 训练纠偏记录与场景禁忌表模板。
+
+## 可选离线工具
+- [skills/independent-business-operator/scripts/audit_ledger.py](skills/independent-business-operator/scripts/audit_ledger.py): 纯本地、无网络的 JSONL 流水审计脚本（Python 3.9+）。
+- [skills/independent-business-operator/scripts/test_audit_ledger.py](skills/independent-business-operator/scripts/test_audit_ledger.py): 合成数据单元测试。
+- [examples/sample-events.jsonl](examples/sample-events.jsonl): 可直接试跑的纯合成示例流水。
