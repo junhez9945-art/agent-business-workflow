@@ -116,6 +116,10 @@ python3 -m unittest discover -s skills/independent-business-operator/scripts
 - 请勿把你填好的配置、真实流水、简历、作品集、客户聊天截图或联系方式提交到公开仓库或 Issue。
 - 本流程不是自动群发器：**不规避平台风控、验证码或访问限制，不伪造履历/案例/互动，不擅自报价、接单、签合同、付费或公开隐私**。平台条款与用户当前授权永远优先，不保证面试、订单、奖项或收入。
 
+## 相关技能合集
+
+更多 Dot / AI Agent 开源技能见总导航：[junhez-agent-skills](https://github.com/junhez9945-art/junhez-agent-skills)。
+
 ## 许可证
 
-本项目采用 [MIT License](LICENSE)。发布前如需署名，可自行将 `LICENSE` 中的版权持有者替换为你的 GitHub 用户名或组织名。
+[MIT License](LICENSE) © 2026 junhez9945-art
